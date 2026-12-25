@@ -1,4 +1,4 @@
-{{ $data := site.Data.mastodon.timeline }}
+{{ $data := hugo.Data.mastodon.timeline }}
 {{ if not $data }}
 <p>No Mastodon timeline data found.</p>
 {{ else }}

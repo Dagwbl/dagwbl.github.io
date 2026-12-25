@@ -224,7 +224,7 @@ services:
 
 languages:
   en:
-    languageName: "EN"
+    label: "EN"
     weight: 1
     taxonomies:
       category: categories
@@ -293,7 +293,7 @@ languages:
             url: cheatsheet
   # disable multi-language support
   zh:
-    languageName: "CN"
+    label: "CN"
     weight: 3
     taxonomies:
       language: zh

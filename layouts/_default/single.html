@@ -47,9 +47,9 @@
 
   {{- if .Content }}
   {{- if eq .Lang "zh"}}
-  <div class="post-content heti heti--classic"><!-- 配置 heti -->
+  <div class="post-content md-content heti heti--classic"><!-- 配置 heti -->
   {{- else }}
-  <div class="post-content">
+  <div class="post-content md-content">
   {{- end }}
     {{- if not (.Param "disableAnchoredHeadings") }}
     {{- partial "anchored_headings.html" .Content -}}

@@ -1,9 +1,9 @@
-{{- if lt hugo.Version "0.112.4" }}
-{{- errorf "=> hugo v0.112.4 or greater is required for hugo-PaperMod to build " }}
+{{- if lt hugo.Version "0.158.0" }}
+{{- errorf "=> hugo v0.158.0 or greater is required for hugo-PaperMod to build " }}
 {{- end -}}
 
 <!DOCTYPE html>
-<html lang="{{ site.Language }}" dir="{{ .Language.LanguageDirection | default "auto" }}">
+<html lang="{{ site.Language }}" dir="{{ .Language.Direction | default "auto" }}" data-theme="{{ site.Params.defaultTheme | default "auto" }}">
 
 {{- if not .Params.tools }} <!-- 如果 tools 不为 true，则加载头部 -->
 <head>
@@ -17,10 +17,10 @@
 {{- if (or (ne .Kind `page` ) (eq .Layout `archives`) (eq .Layout `search`)) -}}
 {{- print "list" -}}
 {{- end -}}
-{{- if eq site.Params.defaultTheme `dark` -}}
-{{- print " dark" }}
-{{- end -}}
 " id="top">
+    <script>
+        document.body.classList.toggle("dark", document.documentElement.dataset.theme === "dark")
+    </script>
     {{- if not .Params.tools }} <!-- 如果 tools 不为 true，则加载头部 -->
         {{- partialCached "header.html" . .Page -}}
     {{- end }}

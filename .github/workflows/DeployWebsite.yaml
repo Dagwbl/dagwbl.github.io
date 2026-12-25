@@ -1,115 +1,108 @@
-# Sample workflow for building and deploying a Hugo site to GitHub Pages
 name: Deploy Hugo site to Pages
 
 on:
-  # Runs on pushes targeting the default branch
   push:
-    branches:
-      - main
-
-  # Allows you to run this workflow manually from the Actions tab
+    branches: [main]
   workflow_dispatch:
   schedule:
-    - cron: '0 15 * * *'  # Runs at 15:00 UTC every day
+    - cron: '0 15 * * *'
 
-# Fix: give GITHUB_TOKEN repo write permission so actions can commit & push
 permissions:
-  contents: write   # <-- changed from read to write
-  pages: write
-  id-token: write
+  contents: read
 
-# Allow only one concurrent deployment, skipping runs queued between the run in-progress and latest queued.
-# However, do NOT cancel in-progress runs as we want to allow these production deployments to complete.
 concurrency:
-  group: "pages"
+  group: pages
   cancel-in-progress: false
 
-# Default to bash
 defaults:
   run:
     shell: bash
 
 jobs:
-  # Fetch Mastodon posts job
   fetch-mastodon:
-    if: ${{ github.event_name == 'schedule' }}
+    if: github.event_name == 'schedule'
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    outputs:
+      revision: ${{ steps.timeline.outputs.revision }}
     steps:
-      - name: Checkout
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v7.0.1
         with:
-          persist-credentials: true   # explicit to ensure the GITHUB_TOKEN is available for push
-      - name: Set up Python
-        uses: actions/setup-python@v5
+          persist-credentials: true
+      - uses: actions/setup-python@v7.1.0
         with:
           python-version: '3.11'
-      - name: Install dependencies
-        run: pip install requests pyyaml
       - name: Fetch Mastodon posts
-        run: python assets/code/fetch_mastodon.py
-      - name: Commit and push changes
         run: |
-          git config --global user.name "github-actions[bot]"
-          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/mastodon/timeline.json || true
-          if git diff --cached --quiet; then
-            echo "No data-content changes detected; not committing."
-            git --no-pager diff --name-only --staged || true
-          else
-            echo "Changes detected — committing and pushing."
-            git commit -m "Update Mastodon timeline [auto]" || echo "Nothing to commit or commit failed"
+          python -m pip install requests pyyaml
+          python assets/code/fetch_mastodon.py
+      - name: Save timeline and record build revision
+        id: timeline
+        run: |
+          git add data/mastodon/timeline.json
+          if ! git diff --cached --quiet; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Update Mastodon timeline [auto]"
             git push
           fi
+          echo "revision=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
 
-  # Build job
   build:
+    needs: fetch-mastodon
+    # Push and manual runs skip the scheduled refresh.
+    if: ${{ !cancelled() && (needs.fetch-mastodon.result == 'success' || needs.fetch-mastodon.result == 'skipped') }}
     runs-on: ubuntu-latest
-    # needs: fetch-mastodon
+    permissions:
+      contents: read
+      pages: read
     env:
-      HUGO_VERSION: 0.154.0
+      HUGO_VERSION: '0.173.1'
+      HUGO_SHA256: b3e0fe7eb335d543c22eda01a6c47d8feacf014747f44259fb77aab12d4f1125
     steps:
-      - name: Install Hugo CLI
-        run: |
-          wget -O ${{ runner.temp }}/hugo.deb https://github.com/gohugoio/hugo/releases/download/v${HUGO_VERSION}/hugo_extended_${HUGO_VERSION}_linux-amd64.deb \
-          && sudo dpkg -i ${{ runner.temp }}/hugo.deb
-      - name: Install Dart Sass
-        run: sudo snap install dart-sass
-      - name: Checkout
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v7.0.1
         with:
+          ref: ${{ needs.fetch-mastodon.outputs.revision || github.sha }}
           submodules: recursive
           fetch-depth: 0
+          persist-credentials: false
+      - name: Install Hugo Extended
+        run: |
+          cd "$RUNNER_TEMP"
+          curl -fsSL --retry 3 -o hugo.deb "https://github.com/gohugoio/hugo/releases/download/v${HUGO_VERSION}/hugo_extended_${HUGO_VERSION}_linux-amd64.deb"
+          echo "$HUGO_SHA256  hugo.deb" | sha256sum --check
+          sudo dpkg -i hugo.deb
+          hugo version
+      - name: Install Dart Sass
+        run: sudo snap install dart-sass
       - name: Setup Pages
         id: pages
-        uses: actions/configure-pages@v4
-      - name: Install Node.js dependencies
-        run: "[[ -f package-lock.json || -f npm-shrinkwrap.json ]] && npm ci || true"
+        uses: actions/configure-pages@v6.0.0
       - name: Build with Hugo
         env:
-          # For maximum backward compatibility with Hugo modules
           HUGO_ENVIRONMENT: production
-          HUGO_ENV: production
           HUGO_PLATFORM: github
+          PAGES_URL: ${{ steps.pages.outputs.base_url }}
         run: |
-          hugo -F\
-            --gc \
-            --minify \
+          hugo -F --gc --minify \
             --config hugo.production.yaml \
-            --baseURL "${{ steps.pages.outputs.base_url }}/"
-
-      - name: Upload artifact
-        uses: actions/upload-pages-artifact@v3
+            --baseURL "${PAGES_URL}/"
+      - uses: actions/upload-pages-artifact@v5.0.1
         with:
           path: ./public
 
-  # Deployment job
   deploy:
+    needs: build
+    if: ${{ !cancelled() && needs.build.result == 'success' }}
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
-    runs-on: ubuntu-latest
-    needs: build
     steps:
       - name: Deploy to GitHub Pages
         id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5.0.1

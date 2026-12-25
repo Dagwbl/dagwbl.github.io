@@ -448,7 +448,7 @@
             </div>
 
             <div class="nav-scroll" id="navScroll">
-                {{ range .Site.Data.navigation }}
+                {{ range hugo.Data.navigation }}
                 <section class="nav-group" data-filter-group>
                     <div class="nav-title">{{ .category | upper }}</div>
                     <div class="nav-items">

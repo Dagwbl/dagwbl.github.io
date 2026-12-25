@@ -154,7 +154,7 @@
 
 <body>
   <div id="resume">
-    {{ $resume := .Site.Data.resume }}
+    {{ $resume := hugo.Data.resume }}
     <div id="contact">
       <h1 id="name">{{ $resume.basics.name }}</h1>
       <div id="contact-info">

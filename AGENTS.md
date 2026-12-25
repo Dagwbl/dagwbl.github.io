@@ -43,7 +43,7 @@ pip install requests pyyaml
 The `.github/workflows/DeployWebsite.yaml` workflow:
 - Runs on push to `main` branch
 - Scheduled daily at 15:00 UTC (fetches Mastodon)
-- Builds with Hugo 0.154.0 + Dart Sass
+- Builds with Hugo 0.173.1 + Dart Sass
 - Deploys to GitHub Pages
 
 ---
@@ -272,8 +272,8 @@ Override PaperMod in `assets/css/extended/custom.css`. Theme uses CSS variables 
 
 ## 7. Environment Notes
 
-- Hugo 0.154.0 (specified in CI)
+- Hugo 0.173.1 (specified in CI)
 - Dart Sass required for SCSS compilation
 - Python 3.11+ for fetch scripts
 - No Node.js build step needed for Hugo (static CSS)
-- Theme: PaperMod v7 (submodule in `themes/PaperMod`)
+- Theme: PaperMod (submodule in `themes/PaperMod`)

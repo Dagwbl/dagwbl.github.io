@@ -4,7 +4,7 @@
   {{- .Page.Scratch.Set "blogcardCSSLoaded" true -}} 
 {{- end }}
 
-{{- range .Site.Data.blogcards.blogcards }}
+{{- range hugo.Data.blogcards.blogcards }}
 <a href="{{ .url }}" class="friend-card" target="_blank"> 
   <div class="card-header">  
     <div class="card-logo"> 
