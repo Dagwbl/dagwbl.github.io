@@ -17,7 +17,6 @@ math: false
 hidemeta: false
 comments: false
 description: "Conjunctions from AimWriting, URL: https://aimwriting.mtutor.engkoo.com"
-canonicalURL: https://canonical.url/to/page
 disableHLJS: false
 disableShare: false
 hideSummary: false

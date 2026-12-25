@@ -1,0 +1,53 @@
+title: "Ben's Blog"
+copyright: ©️ 2025 Ben
+pagination:
+  pagerSize: 7
+# theme: [ "hugo-notice","PaperMod"]
+theme: ["PaperMod"]
+
+defaultContentLanguage: en
+hasCJKLanguage: true # enable for reconginizing and counting CJK languages
+defaultContentLanguageInSubdir: true
+enableInlineShortcodes: true
+enableRobotsTXT: true
+buildDrafts: false
+buildFuture: true
+buildExpired: false
+enableEmoji: true
+pygmentsUseClasses: true
+enableGitInfo: true
+
+mainSections:
+  - posts
+  # - diary
+  - letter
+  # - navi
+ignoreFiles:
+  - \.ignore$  # 忽略所有以 `.ignore` 结尾的文件
+  - ^.obsidian/     # 忽略 `temp` 文件夹及其内容
+  - ^assets/images/old/  # 忽略 `assets/images/old` 文件夹及其内容
+
+minify:
+  disableXML: true
+
+
+outputs:
+  home:
+    - HTML
+    - RSS
+    - JSON
+
+sitemap:
+  disable: false
+  priority: 0.8
+
+services:
+  instagram:
+    disableInlineCSS: true
+  x:
+    disableInlineCSS: true
+
+taxonomies:
+  category: categories
+  tag: tags
+  series: series

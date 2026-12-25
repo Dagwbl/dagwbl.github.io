@@ -1,0 +1,105 @@
+en:
+  label: "英文 English"
+  weight: 1
+  menu:
+    main:
+      - name: Archive
+        url: archives/
+        weight: 1
+      - name: Diary
+        url: diary/
+        weight: 2
+      - name: Categories
+        url: categories/
+        weight: 3
+      # - name: Series
+      #   url: series
+      #   weight: 3
+      - name: Tags
+        url: tags/
+        weight: 4
+      - name: Search
+        url: search/
+        weight: 5
+      - name: 🪶
+        url: /navi/
+        title: Navigation
+        weight: 99
+      # - name: About
+      #   url: /about
+      #   weight: 7
+  params:
+    homeInfoParams:
+      Title: "Timid Thoughts 🌱"
+      Content: |
+        👋 **O troupe of little vagrants of the world, leave your footprints in my words.**  
+        - Thoughts feeds itself with its own words and grows.
+        - Do not linger to gather flowers to keep them, but walk on, for flowers will keep themselves blooming all your way.
+        - We, the rustling leaves, have a voice that answers the storms, but who are you so silent?
+
+    profileMode:
+      enabled: false
+      title: Huh, still alive!
+      imageUrl: "images/ben-bird.svg"
+      imageTitle: Ben
+      imageWidth: 90
+      imageHeight: 90
+      buttons:
+        - name: ⏱️Timeline
+          url: archives/
+        - name: 🕸️Post
+          url: posts
+        - name: 🦉Docs
+          url: guide
+        - name: 📎Collect
+          url: cheatsheet
+zh:
+  label: "Chinese 中文"
+  weight: 3
+  menu:
+    main:
+      - name: 归档
+        url: archives/
+        weight: 1
+      - name: 日记
+        url: diary/
+        weight: 2
+      - name: 分类
+        url: categories/
+        weight: 3
+      - name: 标签
+        url: tags/
+        weight: 4
+      - name: 搜索
+        url: search/
+        weight: 5
+      - name: 🪶
+        url: /navi/
+        title: 导航
+        weight: 99
+  # custom params for each language should be under [langcode].parms - hugo v0.120.0
+  params:
+    homeInfoParams:
+      Title: "胆怯的想法 🌱"
+      Content: |
+        👋 世界上的小流浪者们啊，请在我的文字中留下你们的足迹。
+        - 思想以自己的言语为食，并因此成长。
+        - 不要逗留采集花朵以保存它们，继续前行吧，因为花朵会一路为你绽放。
+        - 我们，这些沙沙作响的树叶，有回应风暴的声音，而你为何如此沉默？
+
+    profileMode:
+      enabled: false
+      title: "呜呼~ \U0001F44B"
+      imageUrl: "images/ben-bird.svg"
+      imageTitle: Ben
+      imageWidth: 90
+      imageHeight: 90
+      buttons:
+        - name: 📆时间轴
+          url: archives/
+        - name: 🕸️信件
+          url: posts/letter
+        - name: 🗃️笔记
+          url: posts/note
+        - name: 📒日记
+          url: posts/diary

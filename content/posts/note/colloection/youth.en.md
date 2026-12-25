@@ -16,7 +16,6 @@ math: false
 hidemeta: false
 comments: true
 description: Desc Text.
-canonicalURL: https://canonical.url/to/page
 disableHLJS: true
 disableShare: false
 hideSummary: false

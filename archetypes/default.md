@@ -4,7 +4,6 @@ date: '{{ .Date }}'
 categories: []
 series: []
 tags: []
-language: en
 showToc: false
 TocOpen: false
 draft: false

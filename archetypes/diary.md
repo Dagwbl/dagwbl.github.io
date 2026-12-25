@@ -1,8 +1,6 @@
 ---
 title: '{{ replace .File.ContentBaseName "-" " " | title }}'
-date:
-  "{ .Date }": 
-language: en
+date: {{ .Date }}
 tags: []
 author: Jeapo
 draft: false

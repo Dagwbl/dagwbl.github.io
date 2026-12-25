@@ -1,0 +1,23 @@
+{{- /* Only publish a legacy redirect while its English URL is unoccupied. */ -}}
+{{- $english := newScratch -}}
+{{- range site.Pages -}}
+    {{- $english.Set (urls.PathUnescape .RelPermalink) true -}}
+{{- end -}}
+{{- $targets := newScratch -}}
+{{- range hugo.Sites -}}
+    {{- if eq .Language.Lang "zh" -}}
+        {{- range .RegularPages -}}
+            {{- $targets.Set (urls.PathUnescape .RelPermalink) .Permalink -}}
+        {{- end -}}
+    {{- end -}}
+{{- end -}}
+{{- range hugo.Data.legacy_english_paths -}}
+    {{- $old := . -}}
+    {{- if not ($english.Get $old) -}}
+        {{- with $targets.Get (replaceRE "^/en/" "/zh/" $old) -}}
+            {{- $html := printf `<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Redirect</title><link rel="canonical" href="%s"><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0; url=%s"></head></html>` (htmlEscape .) (htmlEscape .) -}}
+            {{- $redirect := resources.FromString (path.Join (strings.TrimPrefix "/" $old) "index.html") $html -}}
+            {{- $published := $redirect.RelPermalink -}}
+        {{- end -}}
+    {{- end -}}
+{{- end -}}

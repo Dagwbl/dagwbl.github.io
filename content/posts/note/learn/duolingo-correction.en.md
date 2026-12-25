@@ -15,7 +15,6 @@ math: false
 hidemeta: false
 comments: false
 description: Some notes about English writing.
-canonicalURL: https://canonical.url/to/page
 disableHLJS: false
 disableShare: false
 hideSummary: false

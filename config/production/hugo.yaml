@@ -1,0 +1,33 @@
+baseURL: "https://dagwbl.github.io/"
+
+minify:
+  minifyOutput: true
+
+sitemap:
+  changefreq: daily
+
+params:
+  env: production
+  hideAuthor: false
+
+privacy:
+  googleAnalytics:
+    disable: false
+    respectDoNotTrack: false
+  vimeo:
+    disabled: false
+    simple: true
+  x:
+    disabled: false
+    enableDNT: true
+    simple: true
+  instagram:
+    disabled: false
+    simple: true
+  youtube:
+    disabled: false
+    privacyEnhanced: true
+
+services:
+  googleAnalytics:
+    id: G-BQTJ3STXR7

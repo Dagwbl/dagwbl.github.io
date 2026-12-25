@@ -1,0 +1,14 @@
+baseURL: "http://localhost:1313/"
+publishDir: "../hugo_public"
+resourceDir: "../hugo_resources"
+
+sitemap:
+  changefreq: always
+
+params:
+  env: development
+  hideAuthor: true
+  editPost:
+    URL: "https://github.com/Dagwbl/dagwbl.github.io/edit/main/content"
+    Text: "Edit" # edit text
+    appendFilePath: true # to append file path to Edit link

@@ -1,4 +1,7 @@
 {{- define "main" }}
+{{- if and .IsHome (eq .Lang "en") -}}
+    {{- partial "legacy_redirects.html" . -}}
+{{- end -}}
 
 {{- if (and site.Params.profileMode.enabled .IsHome) }}
 {{- partial "index_profile.html" . }}

@@ -7,7 +7,7 @@ categories:
   - original
 tags:
   - thought
-language: en
+language: zh
 showToc: false
 TocOpen: false
 draft: false

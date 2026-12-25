@@ -1,0 +1,80 @@
+mermaid: true
+InsteadPicture: true
+ShowMetaDate: true
+description: "A blog about technology, programming, and life."
+keywords: [blog, technology, programming, life, personal, diary, note, letter, code, navigation]
+author: Ben
+dateFormat: "2006-01-02"
+# author: ["Me", "You"] # multiple authors
+ShowFullTextinRSS: true
+defaultTheme: auto
+disableThemeToggle: false
+ShowReadingTime: true
+# disableSpecial1stPost: true
+disableScrollToTop: false
+displayFullLangName: true
+label:
+  icon: images/ben-bird.svg
+  iconHeight: 35
+ShowPostNavLinks: true
+ShowBreadCrumbs: true
+ShowCodeCopyButtons: true
+ShowRssButtonInSectionTermList: true
+ShowWordCount: true
+UseHugoToc: true
+ShowAllPagesInArchive: false
+ShowPageNums: true
+ShowToc: true
+TocOpen: true
+comments: true
+busuanzi:
+  enable: true
+  homePage: false
+  # 配置是否显示访问量
+# images: ["/images/wallpaperflare.com_flower.jpg"]
+ShowShareButtons: false
+ShareButtons: [x, linkedin, reddit, telegram, ycombinator, whatsapp]
+socialIcons:
+  - name: github
+    title: View Source on Github
+    url: "https://github.com/Dagwbl/"
+  # - name: googlescholar
+  #   title: Google scholar
+  #   url: "https://scholar.google.com"
+  - name: youtube
+    title: Watch some interesting videos
+    url: "https://youtube.com"
+  # - name: x
+  #   url: "https://twitter.com"
+  - name: bilibili
+    url: "https://bilibili.com"
+  # - name: tiktok
+  #   url: "https://tiktok.com"
+  - name: Discord
+    title: Join discord community
+    url: "https://discord.com/channels/@me"
+  - name: reddit
+    title: Take a rest for fun :)
+    url: "https://reddit.com"
+
+assets:
+  disableHLJS: true
+  favicon: "images/ben-bird.svg"
+  favicon16x16: "favicon/ben-bird-16.png"
+  favicon32x32: "favicon/ben-bird-32.png"
+  # apple_touch_icon: "<link / abs url>"
+  # safari_pinned_tab: "<link / abs url>"
+
+# cover:
+#     hidden: true # hide everywhere but not in structured data
+#     hiddenInList: true # hide on list pages and home
+#     hiddenInSingle: true # hide on single page
+
+fuseOpts:
+    isCaseSensitive: false
+    shouldSort: true
+    location: 0
+    distance: 1000
+    threshold: 0.4
+    minMatchCharLength: 0
+    keys: ["title", "permalink", "summary", "content"]

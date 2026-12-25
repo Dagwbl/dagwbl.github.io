@@ -1,0 +1,46 @@
+defaultMarkdownHandler: goldmark
+goldmark:
+  extensions:
+    definitionList: true
+    footnote: true
+    linkify: true
+    strikethrough: true
+    table: true
+    taskList: true
+    typographer: true
+    extras:
+      delete:
+        enable: false
+      insert:
+        enable: false
+      mark:
+        enable: true
+      subscript:
+        enable: false
+      superscript:
+        enable: false
+  parser:
+    attribute:
+      block: true
+      title: true
+    wrapStandAloneImageWithinParagraph: false
+    autoHeadingID: true
+    autoHeadingIDType: github
+  renderer:
+    hardWraps: true
+    unsafe: true
+    xHTML: false
+highlight:
+  codeFences: true
+  guessSyntax: true
+  hl_Lines: ""
+  lineNoStart: 1
+  lineNos: true
+  lineNumbersInTable: true
+  noClasses: true
+  style: monokai
+  tabWidth: 4
+tableOfContents:
+  endLevel: 3
+  ordered: false
+  startLevel: 2

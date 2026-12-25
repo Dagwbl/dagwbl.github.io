@@ -22,8 +22,8 @@ hugo server -F
 ### Production Build
 
 ```bash
-# Production build (uses hugo.production.yaml)
-hugo -F --gc --minify --config hugo.production.yaml
+# Production build (loads config/production automatically)
+hugo --gc --minify
 ```
 
 ### Python Scripts
@@ -75,9 +75,8 @@ Every content file requires this frontmatter structure:
 ---
 title: "Page Title"
 date: 2025-01-01T12:00:00+08:00
-categories: [note, English]
-tags: ["english"]
-language: en
+categories: [note]
+tags: []
 showToc: true
 TocOpen: false
 draft: false
@@ -88,7 +87,7 @@ description: "Page description."
 disableHLJS: false
 disableShare: false
 hideSummary: false
-searchHidden: true
+searchHidden: false
 ShowReadingTime: true
 ShowBreadCrumbs: true
 ShowPostNavLinks: true
@@ -100,10 +99,10 @@ ShowRssButtonInSectionTermList: true
 
 ### Bilingual Content
 
-- Chinese posts: `content/posts/note/post-name.md`
-- English translations: `content/posts/note/post-name.en.md`
-- Set `language: en` in frontmatter for English versions
-- Original Chinese posts don't need explicit language field (defaults to `zh`)
+- Chinese posts: `content/posts/note/post-name.zh.md`
+- English posts: `content/posts/note/post-name.en.md`
+- Use the same base filename for both versions when a translation exists. Create only one file for single-language content.
+- Use the language suffix for all new content and section index files. Hugo assigns unsuffixed files to English.
 
 ### CSS Conventions
 
@@ -182,8 +181,10 @@ if __name__ == '__main__':
 
 ```
 D:\blog\
-├── hugo.yaml              # Main Hugo config
-├── hugo.production.yaml    # Production config overrides
+├── config/
+│   ├── _default/          # Shared Hugo, language, markup and theme settings
+│   ├── development/       # Local server overrides
+│   └── production/        # Production build overrides
 ├── archetypes/             # Content templates
 │   ├── default.md
 │   └── posts.md
@@ -220,13 +221,11 @@ D:\blog\
 ### Creating New Posts
 
 ```bash
-# Use Hugo to scaffold
-hugo new posts/note/my-new-post.md
+# Scaffold a post in its original language
+hugo new posts/note/my-new-post.zh.md
 
-# Then manually add .en.md translation
-cp content/posts/note/my-new-post.md content/posts/note/my-new-post.en.md
-# Edit frontmatter: set language: en, translate title
-# Remove content, replace with English version
+# If an English translation exists, scaffold it with the same base filename
+hugo new posts/note/my-new-post.en.md
 ```
 
 ### Adding Components
@@ -253,7 +252,7 @@ Override PaperMod in `assets/css/extended/custom.css`. Theme uses CSS variables 
 
 ## 5. Important Paths
 
-- **Hugo config**: `hugo.yaml` (bilingual EN/CN menus)
+- **Hugo config**: `config/_default/hugo.yaml` (shared settings), `config/_default/languages.yaml` (bilingual menus)
 - **Custom CSS**: `assets/css/extended/custom.css`
 - **Content archetypes**: `archetypes/posts.md`
 - **Shortcodes**: `layouts/shortcodes/*.html`

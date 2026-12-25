@@ -86,7 +86,6 @@ jobs:
           PAGES_URL: ${{ steps.pages.outputs.base_url }}
         run: |
           hugo -F --gc --minify \
-            --config hugo.production.yaml \
             --baseURL "${PAGES_URL}/"
       - uses: actions/upload-pages-artifact@v5.0.1
         with:

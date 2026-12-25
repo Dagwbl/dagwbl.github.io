@@ -1,11 +1,10 @@
 ---
 title: '{{ replace .File.ContentBaseName "-" " " | title }}'
 date: {{ .Date }}
-language: en
 math: false
 # weight: 1
 # aliases: ["/first"]
-tags: ["english"]
+tags: []
 author: "ZJeapo"
 # author: ["Me", "You"] # multiple authors
 showToc: true
@@ -14,12 +13,10 @@ draft: false
 hidemeta: false
 comments: false
 description: ""
-canonicalURL: "https://canonical.url/to/page"
-disableHLJS: true # to disable highlightjs
 disableShare: false
 disableHLJS: false
 hideSummary: false
-searchHidden: true
+searchHidden: false
 ShowReadingTime: true
 ShowBreadCrumbs: true
 ShowPostNavLinks: true

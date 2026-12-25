@@ -1,5 +1,5 @@
 ---
-title: "Navi"
+title: "导航"
 description: "Personal useful colloection of tools"
 layout: "navi"
 tools: true
