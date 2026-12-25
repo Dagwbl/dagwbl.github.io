@@ -35,27 +35,48 @@ busuanzi:
 ShowShareButtons: false
 ShareButtons: [x, linkedin, reddit, telegram, ycombinator, whatsapp]
 socialIcons:
+  # Professional
   - name: github
     title: View Source on Github
     url: "https://github.com/Dagwbl/"
+  - name: linkedin
+    title: Connect on LinkedIn
+    url: "https://www.linkedin.com/in/jinpeng-zhu-ab9671436/"
+  # Microblogs
+  - name: x
+    title: Follow me on X
+    url: "https://x.com/JeapoZ"
+  - name: bluesky
+    title: Follow me on Bluesky
+    url: "https://bsky.app/profile/jpzhu.bsky.social"
+  - name: mastodon
+    title: Follow me on Mastodon
+    url: "https://techhub.social/@pong"
+  - name: xiaohongshu
+    title: 小红书
+    url: "https://www.xiaohongshu.com/user/profile/62b6b94b000000001902b91c"
+  # Video
+  - name: youtube
+    title: My YouTube channel
+    url: "https://www.youtube.com/@JeapoZ"
+  - name: bilibili
+    title: My Bilibili space
+    url: "https://space.bilibili.com/98744015"
+  # Community
+  - name: reddit
+    title: Find me on Reddit
+    url: "https://www.reddit.com/user/Shot-Low-3565/"
+  - name: Discord
+    title: Find me on Discord
+    url: "https://discord.com/users/1049670384494063666"
+  - name: telegram
+    title: Message me on Telegram
+    url: "https://t.me/Dagwbl"
   # - name: googlescholar
   #   title: Google scholar
   #   url: "https://scholar.google.com"
-  - name: youtube
-    title: Watch some interesting videos
-    url: "https://youtube.com"
-  # - name: x
-  #   url: "https://twitter.com"
-  - name: bilibili
-    url: "https://bilibili.com"
   # - name: tiktok
   #   url: "https://tiktok.com"
-  - name: Discord
-    title: Join discord community
-    url: "https://discord.com/channels/@me"
-  - name: reddit
-    title: Take a rest for fun :)
-    url: "https://reddit.com"
 
 assets:
   disableHLJS: true

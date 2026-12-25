@@ -30,9 +30,8 @@ en:
       #   weight: 7
   params:
     homeInfoParams:
-      Title: "Timid Thoughts 🌱"
+      Title: "Little vagrants of the world, leave your footprints here 🍃"
       Content: |
-        👋 **O troupe of little vagrants of the world, leave your footprints in my words.**  
         - Thoughts feeds itself with its own words and grows.
         - Do not linger to gather flowers to keep them, but walk on, for flowers will keep themselves blooming all your way.
         - We, the rustling leaves, have a voice that answers the storms, but who are you so silent?
@@ -80,9 +79,8 @@ zh:
   # custom params for each language should be under [langcode].parms - hugo v0.120.0
   params:
     homeInfoParams:
-      Title: "胆怯的想法 🌱"
+      Title: "世界上的小流浪者们，请留下你们的足迹 🍃"
       Content: |
-        👋 世界上的小流浪者们啊，请在我的文字中留下你们的足迹。
         - 思想以自己的言语为食，并因此成长。
         - 不要逗留采集花朵以保存它们，继续前行吧，因为花朵会一路为你绽放。
         - 我们，这些沙沙作响的树叶，有回应风暴的声音，而你为何如此沉默？
