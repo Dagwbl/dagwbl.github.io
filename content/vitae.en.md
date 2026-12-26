@@ -1,6 +1,7 @@
 ---
 title: "Vitae Resume"
 layout: "resume"
+aliases: [/navi/vitae/]
 customjscssraw:
   - >
     <style>

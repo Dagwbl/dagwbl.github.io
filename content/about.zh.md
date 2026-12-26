@@ -1,6 +1,8 @@
 ---
-title: "About"
+title: "关于"
 date: 2024-03-01
+aliases: [/navi/friend_links/]
+showToc: false
 ---
 
 |Nickname|ZJeapo|
@@ -16,3 +18,7 @@ The world puts off its mask of vastness to its lover. It becomes small as one so
 {{< heatmap >}}
 
 {{< music server="netease" type="playlist" id="726854551" >}}
+
+## 友情链接 {#friend-links}
+
+{{< blogcards >}}

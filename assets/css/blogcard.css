@@ -3,7 +3,9 @@
     vertical-align: top;
     width: 180px;
     height: 150px;
-    background: #fff;
+    background: var(--entry);
+    border: 1px solid var(--border);
+    overflow: hidden;
     border-radius: 12px;
     box-shadow: 0 2px 8px rgba(0,0,0,0.05);
     position: relative;
@@ -65,7 +67,7 @@
 
   .card-desc {
     font-size: 0.85rem;
-    color: #666;
+    color: var(--secondary);
     text-align: left;
     display: -webkit-box;
     -webkit-line-clamp: 2;
@@ -89,4 +91,21 @@
   }
   .tag-misc {
     background-color: #8b5cf6;
+  }
+
+  /* Undo article link and image styles inside the cards */
+  .post-content a.friend-card,
+  .post-content a.friend-card * {
+    text-decoration: none;
+    box-shadow: none;
+    border-bottom-width: 0;
+  }
+  .post-content a.friend-card {
+    border-bottom-width: 1px;
+  }
+  .post-content .friend-card .card-title {
+    color: var(--primary);
+  }
+  .post-content .friend-card .card-logo img {
+    margin: 0;
   }

@@ -67,7 +67,7 @@ module.exports = async function (params) {
         console.log(`日记 "${diaryName}" 的内容已复制到剪贴板`);
 
         // 打开指定网站
-        const url = "https://dagwbl.github.io/en/navi/#one-diary";
+        const url = "https://web.xianfengtech.cn/web2/#/record";
         await openUrl(url);
         new Notice("The content of the diary has been copied to the clipboard and the website has been opened.");
 

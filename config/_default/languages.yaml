@@ -21,13 +21,9 @@ en:
       - name: Search
         url: search/
         weight: 5
-      - name: 🪶
-        url: /navi/
-        title: Navigation
+      - name: About
+        url: about/
         weight: 99
-      # - name: About
-      #   url: /about
-      #   weight: 7
   params:
     homeInfoParams:
       Title: "Little vagrants of the world, leave your footprints here 🍃"
@@ -72,9 +68,8 @@ zh:
       - name: 搜索
         url: search/
         weight: 5
-      - name: 🪶
-        url: /navi/
-        title: 导航
+      - name: 关于
+        url: about/
         weight: 99
   # custom params for each language should be under [langcode].parms - hugo v0.120.0
   params:

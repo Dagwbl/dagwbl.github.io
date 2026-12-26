@@ -1,7 +1,7 @@
 ---
 title: "书签"
 description: "Common website address"
-category: "local"
+aliases: [/navi/bookmarks/]
 icon: "🔖"
 tools: true
 weight: 3

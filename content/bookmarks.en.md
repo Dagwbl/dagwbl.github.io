@@ -1,10 +1,10 @@
 ---
-title: "友情链接"
-description: "Other blog links"
-category: "local"
-icon: "🏂"
+title: "Bookmarks"
+description: "Common website address"
+aliases: [/navi/bookmarks/]
+icon: "🔖"
 tools: true
-weight: 4
+weight: 3
 customjscssraw:
   - >
     <style>
@@ -14,4 +14,4 @@ customjscssraw:
     </style>
 ---
 
-{{< blogcards >}}
+{{< bookmarks >}}
