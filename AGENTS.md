@@ -191,7 +191,8 @@ D:\blog\
 ├── assets/
 │   ├── css/               # SCSS/CSS files
 │   │   └── extended/       # Custom PaperMod overrides
-│   └── code/               # Utility scripts (JS/Python)
+│   ├── code/               # Utility scripts (JS/Python)
+│   └── obsidian/           # Obsidian workspace (homepage, to-do, Templater scripts, prompts); not used by Hugo
 ├── content/
 │   ├── posts/             # Blog posts
 │   │   ├── note/          # Notes category

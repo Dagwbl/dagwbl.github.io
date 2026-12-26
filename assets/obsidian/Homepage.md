@@ -1,27 +1,62 @@
 ### **✔️ [Activity](Heatmap.md) & To-do**
 
+```contributionGraph
+title: Contributions activity
+graphType: default
+dateRangeValue: 300
+dateRangeType: LATEST_DAYS
+startOfWeek: "1"
+showCellRuleIndicators: true
+titleStyle:
+  textAlign: left
+  fontSize: 16px
+  fontWeight: normal
+dataSource:
+  type: PAGE
+  value: ""
+  dateField: {}
+fillTheScreen: false
+enableMainContainerShadow: false
+cellStyleRules:
+  - id: Lovely_a
+    color: "#fedcdc"
+    min: 1
+    max: 2
+  - id: Lovely_b
+    color: "#fdb8bf"
+    min: 2
+    max: 3
+  - id: Lovely_c
+    color: "#f892a9"
+    min: 3
+    max: 5
+  - id: Lovely_d
+    color: "#ec6a97"
+    min: 5
+    max: 9999
+cellStyle:
+  borderRadius: ""
 
+```
 ```tasks
 short mode
 hide task count
 not done
-path includes assist
+path includes assets/obsidian
 ```
 
-`button-new-article` `button-new-note`  `button-new-letter`
+**New:** `button-new-article` `button-new-note`  `button-new-letter` `button-new-poem`  
 
- `button-new-poem`  `button-new-diary`   `button-record-now` 
- 
- `button-new-todo` `button-jump-1note`
+**Record:**  `button-new-diary`   `button-record-now` `button-new-todo` `button-jump-1note`
 
-**Sync to OSS:** `button-sync` 
+**Sync to GitHub:** `button-commit` `button-sync`  `button-hugo-server`
 
 ### 📝 **Draft Box**
 ```dataview
 table without id
-    link(file.path, replace(replace(file.name, ".en", ""),"*.zh","")) AS "File",
-    title AS "Title",
-    dateformat(date, "yyyy-MM-dd") AS "Date"
+	link(file.path, replace(replace(file.name, ".en", ""),"*.zh","")) AS "File",
+	title AS "Title",
+	dateformat(date, "yyyy-MM-dd") AS "Date"
 from "content"
 where draft=true and !contains(file.name, "index")
 sort date desc
@@ -31,14 +66,14 @@ limit 10
 
 ### **📁 Article Box**
 ```dataview
-table without id
-	link(file.path) AS "File",
-	title AS "Title",
-	dateformat(date, "yyyy-MM-dd") AS "Date"
-from "content"
-where draft=false
-sort date desc
-limit 15
+TABLE WITHOUT ID
+    link(file.path) AS "File",
+    title AS "Title",
+    dateformat(date(date), "yyyy-MM-dd") AS "Date"
+FROM "content"
+WHERE draft = false AND date
+SORT date(date) DESC
+LIMIT 15
 ```
 
 ### **📈 Statistics**
@@ -81,7 +116,6 @@ result += `| Draft | ${da[1]} | ${da[6]} | ${da[7]} | ${da[8]} | ${da[9]} |\n`;
 
 const container = dv.container;
 container.style.overflowX = "hidden";
-
 
 // 展示信息
 dv.paragraph(result);
@@ -127,6 +161,13 @@ action QuickAdd: New Poem
 ^button-new-poem
 
 ```button
+name 🗿 Commit
+type command
+action QuickAdd: Commit
+```
+^button-commit
+
+```button
 name 🔃 Sync
 type command
 action QuickAdd: Sync Vault
@@ -154,3 +195,9 @@ action QuickAdd: Jump 1note
 ```
 ^button-jump-1note
 
+```button
+name 💻 Server
+type command
+action QuickAdd: Hugo Server
+```
+^button-hugo-server

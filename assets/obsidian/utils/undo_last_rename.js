@@ -1,5 +1,5 @@
 module.exports = async (tp) => {
-  const undoFile = app.vault.getAbstractFileByPath("assist/log/rename_undo.json");
+  const undoFile = app.vault.getAbstractFileByPath("assets/obsidian/log/rename_undo.json");
   if (!undoFile) {
     new Notice("没有找到 undo 记录");
     return;

@@ -1,7 +1,7 @@
 module.exports = async (tp) => {
   const input = await tp.system.prompt(
-    "请输入：目录路径 | 原始扩展名 | 目标扩展名\n例如：assist|.zh.md|.md",
-    "assist|.zh.md|.md"
+    "请输入：目录路径 | 原始扩展名 | 目标扩展名\n例如：assets/obsidian|.zh.md|.md",
+    "assets/obsidian|.zh.md|.md"
   );
 
   if (!input || !input.includes("|")) {
@@ -63,12 +63,12 @@ module.exports = async (tp) => {
   }
 
   // 保存记录以便撤销
-  const undoFile = app.vault.getAbstractFileByPath("assist/log/rename_undo.json");
+  const undoFile = app.vault.getAbstractFileByPath("assets/obsidian/log/rename_undo.json");
   const content = JSON.stringify(renameMap, null, 2);
   if (undoFile) {
     await app.vault.modify(undoFile, content);
   } else {
-    await app.vault.create("assist/log/rename_undo.json", content);
+    await app.vault.create("assets/obsidian/log/rename_undo.json", content);
   }
 
   new Notice(`重命名完成，成功 ${renamedCount}/${filesToRename.length} 个文件。可通过 undo 恢复`);
