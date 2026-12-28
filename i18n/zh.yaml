@@ -79,3 +79,33 @@
 
 - id: pagination_page
   translation: '页'
+
+- id: heatmapMon
+  translation: '周一'
+
+- id: heatmapWed
+  translation: '周三'
+
+- id: heatmapFri
+  translation: '周五'
+
+- id: heatmapSun
+  translation: '周日'
+
+- id: heatmapLess
+  translation: '少'
+
+- id: heatmapMore
+  translation: '多'
+
+- id: heatmapPost
+  translation: '篇'
+
+- id: heatmapPosts
+  translation: '篇'
+
+- id: heatmapWord
+  translation: '字'
+
+- id: heatmapWords
+  translation: '字'

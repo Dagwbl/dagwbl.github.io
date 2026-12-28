@@ -1,0 +1,92 @@
+/* About page: quote and facts, set with {.quote .about-quote} and {.about-facts} */
+.post-content .about-quote {
+    margin: 8px 0 36px;
+    padding: 0;
+    border: 0;
+    background: none;
+    font-family: 'LXGW WenKai Screen', serif;
+    font-size: 24px;
+    line-height: 1.6;
+    color: var(--primary);
+}
+
+.post-content .about-quote p {
+    margin: 0;
+    padding: 0;
+    text-align: start;
+    text-wrap: pretty;
+}
+
+@media (max-width: 480px) {
+    .post-content .about-quote {
+        font-size: 20px;
+    }
+}
+
+.post-content table.about-facts {
+    display: table;
+    width: 100%;
+    margin: 0 0 40px;
+    border: 0;
+    border-collapse: collapse;
+    font-size: 16px !important; /* custom.css sets table text with !important */
+}
+
+.post-content .about-facts thead {
+    display: none;
+}
+
+.post-content .about-facts tr,
+.post-content .about-facts tr:nth-child(even) {
+    background: none;
+    border: 0;
+}
+
+.post-content table.about-facts:not(.highlighttable, .highlight table, .gist .highlight) td {
+    padding: 5px 0 !important;
+    border: 0;
+    line-height: 1.6;
+    text-align: start;
+    overflow-wrap: anywhere;
+}
+
+.post-content .about-facts td:first-child {
+    width: 8.5em;
+    color: var(--secondary);
+}
+
+.post-content .heatmap_container {
+    margin-bottom: 28px;
+}
+
+/* Music player in dark mode */
+.dark .aplayer {
+    background: var(--entry);
+    box-shadow: 0 0 0 1px var(--border);
+}
+
+.dark .aplayer .aplayer-info .aplayer-music,
+.dark .aplayer .aplayer-list ol li {
+    color: var(--primary);
+}
+
+.dark .aplayer .aplayer-info .aplayer-music .aplayer-author,
+.dark .aplayer .aplayer-list ol li .aplayer-list-author,
+.dark .aplayer .aplayer-lrc p {
+    color: var(--secondary);
+}
+
+.dark .aplayer.aplayer-withlist .aplayer-info,
+.dark .aplayer .aplayer-list ol li {
+    border-color: var(--border);
+}
+
+.dark .aplayer .aplayer-list ol li:hover,
+.dark .aplayer .aplayer-list ol li.aplayer-list-light {
+    background: var(--code-bg);
+}
+
+.dark .aplayer .aplayer-lrc::before,
+.dark .aplayer .aplayer-lrc::after {
+    display: none;
+}

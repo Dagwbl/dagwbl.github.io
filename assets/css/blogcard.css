@@ -1,111 +1,93 @@
-.friend-card {
-    display: inline-block;
-    vertical-align: top;
-    width: 180px;
-    height: 150px;
-    background: var(--entry);
-    border: 1px solid var(--border);
-    overflow: hidden;
-    border-radius: 12px;
-    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
-    position: relative;
-    text-decoration: none;
-    color: inherit;
-    transition: transform 0.2s ease;
-    margin: 0.5rem;
-    padding: 1rem 1rem 0.8rem 1rem;
-    box-sizing: border-box;
+.friend-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+  gap: 4px 12px;
+  margin-inline: -10px;
+}
+
+.post-content a.friend-card,
+.post-content a.friend-card * {
+  text-decoration: none;
+  box-shadow: none;
+  border: 0;
+}
+
+.post-content a.friend-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+  padding: 10px;
+  border-radius: 10px;
+  color: var(--primary);
+  transition: background-color 0.15s;
+}
+
+.post-content a.friend-card:hover,
+.post-content a.friend-card:focus-visible {
+  background: var(--code-bg);
+}
+
+.friend-card .card-logo {
+  position: relative;
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 40px;
+  height: 40px;
+  overflow: hidden;
+  border-radius: 50%;
+  background: var(--tertiary);
+  color: var(--secondary);
+}
+
+.post-content .friend-card .card-logo img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  border-radius: 0;
+  object-fit: cover;
+  background: #fff;
+}
+
+.friend-card .card-text {
+  min-width: 0;
+}
+
+.friend-card .card-title,
+.friend-card .card-desc {
+  display: block;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  line-height: 1.5;
+}
+
+.friend-card .card-title {
+  font-size: 16px;
+}
+
+.friend-card .card-desc {
+  font-size: 13px;
+  color: var(--secondary);
+}
+
+@media (max-width: 480px) {
+  .friend-cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 2px 4px;
+    margin-inline: -8px;
   }
-/* Media query for mobile devices */
-@media (max-width: 768px) {
-  .friend-card {
-      width: calc(50% - 1rem); /* Ensure two cards fit in a row */
-      margin: 0.4rem; /* Adjust margin for spacing */
+
+  .post-content a.friend-card {
+    gap: 9px;
+    padding: 8px;
+  }
+
+  .friend-card .card-logo {
+    width: 32px;
+    height: 32px;
   }
 }
-  .friend-card:hover {
-    transform: translateY(-4px);
-  }
-
-  .card-header {
-    display: flex;
-    justify-content: space-between;
-    align-items: flex-start;
-    margin-bottom: 0.5rem;
-  }
-
-  .card-logo img {
-    width: 40px;
-    height: 40px;
-    border-radius: 6px;
-    object-fit: cover;
-  }
-
-  .card-tags {
-    display: flex;
-    gap: 0.3rem;
-  }
-
-  .card-tag {
-    font-size: 0.7rem;
-    padding: 0.2rem 0.5rem;
-    border-radius: 999px;
-    color: white;
-    font-weight: bold;
-    line-height: 1.2;
-  }
-
-  .card-title {
-    font-weight: bold;
-    font-size: 1rem;
-    margin-bottom: 0.5rem;
-    text-align: left;
-    white-space: nowrap;
-    overflow: hidden;
-    text-overflow: ellipsis;
-  }
-
-  .card-desc {
-    font-size: 0.85rem;
-    color: var(--secondary);
-    text-align: left;
-    display: -webkit-box;
-    -webkit-line-clamp: 2;
-    -webkit-box-orient: vertical;
-    overflow: hidden;
-    line-height: 1.4;
-  }
-
-  /* 标签颜色 */
-  .tag-code {
-    background-color: #3b82f6;
-  }
-  .tag-hugo {
-    background-color: #ff3db4;
-  }
-  .tag-life {
-    background-color: #10b981;
-  }
-  .tag-design {
-    background-color: #f59e0b;
-  }
-  .tag-misc {
-    background-color: #8b5cf6;
-  }
-
-  /* Undo article link and image styles inside the cards */
-  .post-content a.friend-card,
-  .post-content a.friend-card * {
-    text-decoration: none;
-    box-shadow: none;
-    border-bottom-width: 0;
-  }
-  .post-content a.friend-card {
-    border-bottom-width: 1px;
-  }
-  .post-content .friend-card .card-title {
-    color: var(--primary);
-  }
-  .post-content .friend-card .card-logo img {
-    margin: 0;
-  }

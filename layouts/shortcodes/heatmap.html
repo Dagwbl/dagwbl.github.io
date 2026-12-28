@@ -2,13 +2,13 @@
 <div class="heatmap_container"> <!-- 全部用 Flex 排版 -->
     <div class="heatmap_content">
         <div class="heatmap_week">
-            <span>Mon</span>
+            <span>{{ i18n "heatmapMon" }}</span>
             <span>&nbsp;</span> <!-- 不需要显示的星期用空格表示 -->
-            <span>Wed</span>
+            <span>{{ i18n "heatmapWed" }}</span>
             <span>&nbsp;</span>
-            <span>Fri</span>
+            <span>{{ i18n "heatmapFri" }}</span>
             <span>&nbsp;</span>
-            <span>Sun</span>
+            <span>{{ i18n "heatmapSun" }}</span>
         </div>
         <div class="heatmap_main">
             <div class="month heatmap_month">
@@ -20,7 +20,7 @@
         </div>
     </div>
     <div class="heatmap_footer">
-        <div class="heatmap_less">Less</div>
+        <div class="heatmap_less">{{ i18n "heatmapLess" }}</div>
         <div class="heatmap_level">
             <span class="heatmap_level_item heatmap_level_0"></span>
             <span class="heatmap_level_item heatmap_level_1"></span>
@@ -28,7 +28,7 @@
             <span class="heatmap_level_item heatmap_level_3"></span>
             <span class="heatmap_level_item heatmap_level_4"></span>
         </div>
-        <div class="heatmap_more">More</div>
+        <div class="heatmap_more">{{ i18n "heatmapMore" }}</div>
     </div>
 </div>
 <style>
@@ -134,6 +134,16 @@
         display: flex;
         flex-direction: column;
     }
+    .heatmap .heatmap_week {
+        margin: 0;
+    }
+    .heatmap_content > .heatmap_week {
+        margin: 0 6px 0 0;
+    }
+    .heatmap_content > .heatmap_week span {
+        height: 12px;
+        white-space: nowrap;
+    }
     .heatmap_day {
         width: 10px;
         height: 10px;
@@ -211,7 +221,8 @@ let currentDate = new Date();
 currentDate.setFullYear(currentDate.getFullYear() - 1);
 let startDate;
 let monthDiv = document.querySelector('.month');
-let monthNames = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+const heatmapLocale = "{{ .Site.Language.Lang }}";
+const monthFormatter = new Intl.DateTimeFormat(heatmapLocale, { month: 'short' });
 if (window.innerWidth < 768) {
     numMonths = 6;
 } else {
@@ -221,7 +232,7 @@ let startMonthIndex = (currentDate.getMonth() - (numMonths - 1) + 12) % 12;
 for (let i = startMonthIndex; i < startMonthIndex + numMonths; i++) {
     let monthSpan = document.createElement('span');
     let monthIndex = i % 12;
-    monthSpan.textContent = monthNames[monthIndex];
+    monthSpan.textContent = monthFormatter.format(new Date(2000, monthIndex, 1));
     monthDiv.appendChild(monthSpan);
 }
 function getStartDate() {
@@ -253,10 +264,12 @@ function createDay(date, title, count, post) {
         tooltip.className = "heatmap_tooltip";
         let tooltipContent = "";
         if (post && parseInt(post, 10) !== 0) {
-            tooltipContent += '<span class="heatmap_tooltip_post">' + '共 ' + post + ' 篇' + '</span>';
+            const unit = post === 1 ? "{{ i18n "heatmapPost" }}" : "{{ i18n "heatmapPosts" }}";
+            tooltipContent += `<span class="heatmap_tooltip_post">${post} ${unit}</span>`;
         }
         if (count && parseInt(count, 10) !== 0) {
-            tooltipContent += '<span class="heatmap_tooltip_count">' + ' ' + count + ' 字；' + '</span>';
+            const unit = count === 1 ? "{{ i18n "heatmapWord" }}" : "{{ i18n "heatmapWords" }}";
+            tooltipContent += `<span class="heatmap_tooltip_count"> · ${count} ${unit}</span>`;
         }
         if (title && parseInt(title, 10) !== 0) {
             tooltipContent += '<span class="heatmap_tooltip_title">' + title + '</span>';
@@ -309,7 +322,7 @@ function createHeatmap() {
         const articleDataList = blogInfo.pages.filter(page => page.date === dateString);
         if (articleDataList.length > 0) {
             const titles = articleDataList.map(data => data.title);
-            const title = titles.map(t => `《${t}》`).join('<br />');
+            const title = titles.map(t => heatmapLocale === "zh" ? `《${t}》` : t).join('<br />');
             let count = 0;
             let post = articleDataList.length;
             articleDataList.forEach(data => {
@@ -329,7 +342,7 @@ function createHeatmap() {
 }
 function formatDate(date) {
     const options = { month: 'short', day: 'numeric', year: 'numeric' };
-    return date.toLocaleDateString('en-US', options);
+    return date.toLocaleDateString(heatmapLocale, options);
 }
 createHeatmap();
 </script>

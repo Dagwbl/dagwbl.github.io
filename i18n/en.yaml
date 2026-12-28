@@ -79,3 +79,33 @@
 
 - id: pagination_page
   translation: 'page'
+
+- id: heatmapMon
+  translation: 'Mon'
+
+- id: heatmapWed
+  translation: 'Wed'
+
+- id: heatmapFri
+  translation: 'Fri'
+
+- id: heatmapSun
+  translation: 'Sun'
+
+- id: heatmapLess
+  translation: 'Less'
+
+- id: heatmapMore
+  translation: 'More'
+
+- id: heatmapPost
+  translation: 'post'
+
+- id: heatmapPosts
+  translation: 'posts'
+
+- id: heatmapWord
+  translation: 'word'
+
+- id: heatmapWords
+  translation: 'words'
