@@ -9,11 +9,11 @@ This is a **Hugo-based blog** using the PaperMod theme. It supports bilingual co
 ### Local Development
 
 ```bash
-# Start Hugo dev server with drafts (Windows PowerShell)
+# Start Hugo dev server with drafts
 hugo server -D
 
-# Or use the cross-platform start script (auto-detects OS)
-./start.sh
+# Preview from a phone on the same Wi-Fi (macOS)
+hugo server -D --bind 0.0.0.0 --baseURL "http://$(ipconfig getifaddr en0)"
 
 # Production preview (without drafts)
 hugo server -F
@@ -29,9 +29,6 @@ hugo --gc --minify
 ### Python Scripts
 
 ```bash
-# Fetch Mastodon timeline
-python assets/code/fetch_mastodon.py
-
 # Create Python virtual environment first if needed:
 python -m venv .venv
 .venv/Scripts\Activate.ps1  # Windows
@@ -42,7 +39,6 @@ pip install requests pyyaml
 
 The `.github/workflows/DeployWebsite.yaml` workflow:
 - Runs on push to `main` branch
-- Scheduled daily at 15:00 UTC (fetches Mastodon)
 - Builds with Hugo 0.173.1 + Dart Sass
 - Deploys to GitHub Pages
 
@@ -162,8 +158,8 @@ import json
 import os
 from datetime import datetime, timezone
 
-def parse_account(entry: str) -> tuple[str, str]:
-    """Parse Mastodon account entry."""
+def parse_entry(entry: str) -> tuple[str, str]:
+    """Parse one entry into a name and value."""
     ...
 
 if __name__ == '__main__':
@@ -245,7 +241,6 @@ Override PaperMod in `assets/css/extended/custom.css`. Theme uses CSS variables 
 | Shortcode | Usage | Description |
 |-----------|-------|-------------|
 | `{{< bilibili "BV号" >}}` | Video embed | Bilibili videos |
-| `{{< mastodon_timeline >}}` | Timeline | Mastodon feed |
 | `{{< audio >}}` | Audio player | Audio playback |
 | `{{< chat >}}` | Chat component | Interactive chat |
 
@@ -257,7 +252,6 @@ Override PaperMod in `assets/css/extended/custom.css`. Theme uses CSS variables 
 - **Custom CSS**: `assets/css/extended/custom.css`
 - **Content archetypes**: `archetypes/posts.md`
 - **Shortcodes**: `layouts/shortcodes/*.html`
-- **Mastodon fetch**: `assets/code/fetch_mastodon.py`
 - **GitHub workflow**: `.github/workflows/DeployWebsite.yaml`
 
 ---
@@ -274,6 +268,6 @@ Override PaperMod in `assets/css/extended/custom.css`. Theme uses CSS variables 
 
 - Hugo 0.173.1 (specified in CI)
 - Dart Sass required for SCSS compilation
-- Python 3.11+ for fetch scripts
+- Python 3.11+ for utility scripts
 - No Node.js build step needed for Hugo (static CSS)
 - Theme: PaperMod (submodule in `themes/PaperMod`)
