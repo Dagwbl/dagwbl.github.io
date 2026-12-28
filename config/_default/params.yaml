@@ -33,7 +33,7 @@ busuanzi:
   # 配置是否显示访问量
 # images: ["/images/wallpaperflare.com_flower.jpg"]
 ShowShareButtons: true
-ShareButtons: [x, linkedin, reddit, telegram, ycombinator, whatsapp]
+ShareButtons: [x, linkedin, reddit, telegram, whatsapp, facebook, ycombinator]
 socialIcons:
   # Professional
   - name: github

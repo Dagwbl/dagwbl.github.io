@@ -350,16 +350,6 @@
     margin-inline-end: 12px;
 }
 
-.share-buttons .social-icons {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-}
-
-.share-buttons .social-icons a {
-    margin-inline-end: 0;
-}
-
 h1:hover .anchor,
 h2:hover .anchor,
 h3:hover .anchor,

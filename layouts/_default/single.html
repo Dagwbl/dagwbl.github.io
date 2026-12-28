@@ -72,10 +72,7 @@
     {{- partial "post_nav_links.html" . }}
     {{- end }}
     {{- if (and site.Params.ShowShareButtons (ne .Params.disableShare true)) }}
-    {{- /* Uses socialIcons from params.yaml, same as the homepage */}}
-    <div class="share-buttons">
-      {{- partial "social_icons.html" (dict) -}}
-    </div>
+    {{- partial "share_icons.html" . -}}
     {{- end }}
 
   </footer>
