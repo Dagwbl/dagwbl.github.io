@@ -37,8 +37,18 @@
   height: 40px;
   overflow: hidden;
   border-radius: 50%;
-  background: var(--tertiary);
-  color: var(--secondary);
+  background: #406b83;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.friend-card:nth-child(3n) .card-logo {
+  background: #476d5b;
+}
+
+.friend-card:nth-child(3n + 1) .card-logo {
+  background: #775b86;
 }
 
 .post-content .friend-card .card-logo img {

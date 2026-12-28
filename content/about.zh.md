@@ -26,4 +26,6 @@ hideMeta: true
 
 ## 友情链接 {#friend-links}
 
+这里的大多数博主都不认识我，我只是喜欢偶尔去他们的博客逛逛。
+
 {{< blogcards >}}

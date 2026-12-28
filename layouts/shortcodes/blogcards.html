@@ -3,7 +3,14 @@
 <div class="friend-cards">
 {{- range hugo.Data.blogcards.blogcards }}
 <a href="{{ .url }}" class="friend-card" target="_blank" rel="noopener" title="{{ .word }}">
-  <span class="card-logo"><span aria-hidden="true">{{ substr .name 0 1 }}</span><img src="{{ .logo }}" alt="" loading="lazy" onerror="this.remove()"></span>
+  <span class="card-logo" aria-hidden="true">
+    {{- substr .name 0 1 | upper -}}
+    {{- with .logo -}}
+      {{- with resources.Get . -}}
+        <img src="{{ (. | fingerprint).RelPermalink }}" width="40" height="40" alt="" loading="lazy" onerror="this.remove()">
+      {{- end -}}
+    {{- end -}}
+  </span>
   <span class="card-text">
     <span class="card-title">{{ .name }}</span>
     <span class="card-desc">{{ .word }}</span>

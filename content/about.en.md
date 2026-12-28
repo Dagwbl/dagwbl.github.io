@@ -26,4 +26,6 @@ hideMeta: true
 
 ## Blogroll {#friend-links}
 
+Most of these bloggers don’t know me. I just like stopping by their blogs now and then.
+
 {{< blogcards >}}
