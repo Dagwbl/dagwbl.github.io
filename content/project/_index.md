@@ -1,7 +1,7 @@
 ---
-title: Projects
-description: 'My projects'
-summary: 'My projects'
+title: 🗂️ Projects
+description: My projects
+summary: My projects
 weight: 75
 draft: true
 ---
