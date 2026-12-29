@@ -9,7 +9,7 @@ TocOpen: false
 draft: false
 math: false
 hidemeta: false
-description: "Desc Text."
+description: ""
 hideSummary: false
 # cover:
 #     image: "<image path/url>" # image path/url

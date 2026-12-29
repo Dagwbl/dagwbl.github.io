@@ -1,10 +1,10 @@
 ---
 title: '{{ .File.ContentBaseName }}'
 date: {{ .Date }}
+description: ""
 categories:
   - diary
-series:
-  - 
+series: []
 tags:
   - 
 mood:

@@ -2,10 +2,9 @@
 title: ''
 author: 
 date: '{{ .Date }}'
-categories:
-  - 
-series:
-  - 
+description: ""
+categories: []
+series: []
 tags:
   - 
 draft: true

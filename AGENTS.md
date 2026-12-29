@@ -243,6 +243,11 @@ Override PaperMod in `assets/css/extended/custom.css`. Theme uses CSS variables 
 | `{{< bilibili "BV号" >}}` | Video embed | Bilibili videos |
 | `{{< audio >}}` | Audio player | Audio playback |
 | `{{< chat >}}` | Chat component | Interactive chat |
+| `{{< right >}}Text{{< /right >}}` | Right-aligned paragraph | Inline Markdown supported |
+
+For right alignment that also displays in Obsidian, use `<p align="right">Text</p>`
+or insert `archetypes/templater/right-align.md` with Templater. This uses HTML
+rather than a Hugo shortcode; use HTML tags for any inline formatting.
 
 ---
 

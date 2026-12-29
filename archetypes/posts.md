@@ -4,6 +4,8 @@ date: {{ .Date }}
 math: false
 # weight: 1
 # aliases: ["/first"]
+categories: []
+series: []
 tags: []
 author: "ZJeapo"
 # author: ["Me", "You"] # multiple authors

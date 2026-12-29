@@ -2,8 +2,9 @@
 title: {{date}}
 date: {{datetime}}
 author: 
-categories: 
-  - 
+description: ""
+categories: []
+series: []
 tags: 
   - 
 publisher: 

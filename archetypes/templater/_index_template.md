@@ -1,7 +1,9 @@
 ---
 title: <% tp.file.folder().split('/').pop() %>
 date: <% tp.date.now() %>
-description: 
+description: ""
+categories: []
+series: []
 summary: 
 weight:
 ---

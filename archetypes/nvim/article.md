@@ -2,10 +2,9 @@
 title: {{date}}
 date: {{datetime}}
 author: 
-categories:
-  - 
-series:
-  - 
+description: ""
+categories: []
+series: []
 tags:
   - 
 draft: true

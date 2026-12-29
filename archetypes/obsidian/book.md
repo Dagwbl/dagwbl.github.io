@@ -2,8 +2,9 @@
 title: <% tp.file.title %>
 date: <% tp.date.now() %>
 author: 
-categories: 
-  - 
+description: ""
+categories: []
+series: []
 tags: 
   - 
 publisher: 

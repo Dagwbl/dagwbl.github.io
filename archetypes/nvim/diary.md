@@ -1,10 +1,10 @@
 ---
 title: {{date}}
 date: {{datetime}}
+description: ""
 categories:
   - diary
-series:
-  - 
+series: []
 tags:
   - 
 mood:

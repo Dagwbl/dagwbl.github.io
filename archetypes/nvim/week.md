@@ -1,6 +1,7 @@
 ---
 title: {{date}}{{week}}
 date: {{datetime}}
+description: ""
 categories:
   - weekly
 series:
