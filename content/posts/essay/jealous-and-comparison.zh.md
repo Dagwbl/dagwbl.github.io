@@ -7,14 +7,8 @@ categories:
   - original
 tags:
   - thought
-language: zh
-showToc: false
-TocOpen: false
 draft: false
-math: false
-hidemeta: false
 description: Desc Text.
-hideSummary: false
 ---
 
 我很嫉妒一些东西，倒不是些财富权利之类什么奢侈的东西，而是一些才华之类的东西。比如说朱自清、史铁生、鲁迅之类的人，之所以不能列举更多是因为我了解的也有限。

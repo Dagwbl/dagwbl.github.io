@@ -7,26 +7,8 @@ categories:
   - note
 tags:
   - cheatsheet
-language:
-  - en
-  - zh
-showToc: true
-TocOpen: true
 draft: false
-math: false
-hidemeta: false
-comments: false
 description: "Conjunctions from AimWriting, URL: https://aimwriting.mtutor.engkoo.com"
-disableHLJS: false
-disableShare: false
-hideSummary: false
-searchHidden: true
-ShowReadingTime: true
-ShowBreadCrumbs: true
-ShowPostNavLinks: true
-ShowWordCount: true
-ShowRssButtonInSectionTermList: true
-UseHugoToc: true
 ---
 
 

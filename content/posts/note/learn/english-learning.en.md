@@ -4,24 +4,8 @@ date: 2025-02-06T20:41:20+08:00
 categories:
   - English
 tags:
-language: en
-showToc: true
-TocOpen: false
 draft: false
-math: false
-hidemeta: false
-comments: false
 description: Some notes about English writing.
-disableHLJS: false
-disableShare: false
-hideSummary: false
-searchHidden: true
-ShowReadingTime: true
-ShowBreadCrumbs: true
-ShowPostNavLinks: true
-ShowWordCount: true
-ShowRssButtonInSectionTermList: true
-UseHugoToc: true
 ---
 
 ## 🗽 English Learning

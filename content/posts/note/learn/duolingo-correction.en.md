@@ -7,24 +7,8 @@ categories:
   - english
 tags:
   - duolingo
-language: en
-showToc: true
-TocOpen: true
 draft: false
-math: false
-hidemeta: false
-comments: false
 description: Some notes about English writing.
-disableHLJS: false
-disableShare: false
-hideSummary: false
-searchHidden: true
-ShowReadingTime: true
-ShowBreadCrumbs: true
-ShowPostNavLinks: true
-ShowWordCount: true
-ShowRssButtonInSectionTermList: true
-UseHugoToc: true
 ---
 
 

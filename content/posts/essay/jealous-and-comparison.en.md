@@ -7,14 +7,8 @@ categories:
   - original
 tags:
   - thought
-language: en
-showToc: false
-TocOpen: false
 draft: false
-math: false
-hidemeta: false
 description: Desc Text.
-hideSummary: false
 ---
 
 I am envious of certain things, not the luxurious ones like wealth or power, but rather talents and the like. For instance, people like Zhu Ziqing, Shi Tiesheng, and Lu Xun, to name a few, though I can't list more due to my limited knowledge.

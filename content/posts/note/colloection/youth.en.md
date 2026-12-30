@@ -8,24 +8,8 @@ categories:
 tags:
   - positive
   - time
-language: en
-showToc: false
-TocOpen: false
 draft: false
-math: false
-hidemeta: false
-comments: true
 description: Desc Text.
-disableHLJS: true
-disableShare: false
-hideSummary: false
-searchHidden: false
-ShowReadingTime: true
-ShowBreadCrumbs: true
-ShowPostNavLinks: true
-ShowWordCount: true
-ShowRssButtonInSectionTermList: true
-UseHugoToc: true
 ---
 
 ## Youth

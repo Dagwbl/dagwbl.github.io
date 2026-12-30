@@ -9,8 +9,6 @@ categories:
 tags:
   - rss
   - software
-language: en
-math: false
 ---
 
 

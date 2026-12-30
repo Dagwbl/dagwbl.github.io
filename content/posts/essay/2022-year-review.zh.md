@@ -3,24 +3,8 @@ title: "2022 年回顾"
 date: 2023-01-17T23:03:00+08:00
 categories: [essay]
 tags: ["年度回顾"]
-language: zh
-showToc: true
-TocOpen: false
 draft: false
-math: false
-hidemeta: false
-comments: true
 description: "2023 年 1 月写下的 2022 年回顾。"
-disableHLJS: false
-disableShare: false
-hideSummary: false
-searchHidden: true
-ShowReadingTime: true
-ShowBreadCrumbs: true
-ShowPostNavLinks: true
-ShowWordCount: true
-UseHugoToc: true
-ShowRssButtonInSectionTermList: true
 ---
 # 2023 年 1 月 17 日
 

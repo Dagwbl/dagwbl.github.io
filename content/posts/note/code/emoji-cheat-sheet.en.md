@@ -10,8 +10,6 @@ tags:
   - markdown
   - unsolved
   - bug
-language: en
-math: false
 ---
 
 

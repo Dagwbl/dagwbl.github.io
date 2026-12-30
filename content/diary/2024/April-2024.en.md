@@ -4,9 +4,6 @@ date: 2024-04-30
 tags: [debate，footprint]
 series: ["2024"]
 categories: diary
-language: en
-tocOpen: true
-math: false
 ---
 
 ## Apr 25

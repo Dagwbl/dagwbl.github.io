@@ -9,7 +9,6 @@ summary: |-
   On a personal level, 2024 could be a year of growth and transformation. Whether it's career planning, academic pursuits, or lifestyle choices, this year offers opportunities to set new goals and embrace change.  
 
   May 2024 bring health, happiness, and success to everyone!
-hidemeta: true
 weight: 75
 draft: false
 ---

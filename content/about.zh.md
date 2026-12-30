@@ -2,8 +2,6 @@
 title: "关于"
 date: 2024-03-01
 aliases: [/navi/friend_links/]
-showToc: false
-hideMeta: true
 ---
 
 > 世界对着它的爱人，把它浩瀚的面具揭下了。

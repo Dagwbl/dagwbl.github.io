@@ -6,24 +6,8 @@ series:
 categories:
   - English learning
 tags:
-language: en
-showToc: true
-TocOpen: true
 draft: false
-math: false
-hidemeta: false
-comments: false
 description: Desc Text.
-disableHLJS: false
-disableShare: false
-hideSummary: false
-searchHidden: true
-ShowReadingTime: true
-ShowBreadCrumbs: true
-ShowPostNavLinks: true
-ShowWordCount: true
-ShowRssButtonInSectionTermList: true
-UseHugoToc: true
 ---
 
 ## Skill

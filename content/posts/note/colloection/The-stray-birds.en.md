@@ -8,10 +8,6 @@ categories:
   - poem
 tags:
   - poem
-comments:
-  - So beautiful.
-language: en
-math: false
 ---
 
 1. Stray birds of summer come to my window sing and fly away. And the leaves of autumn, which have no songs, flutter and fall there with a sigh.

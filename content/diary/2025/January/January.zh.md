@@ -4,14 +4,8 @@ date: '2025-01-07T22:27:13+08:00'
 series: []
 categories: [diary]
 tags: [thought]
-language: zh
-showToc: false
-TocOpen: false
 draft: false
-math: false
-hidemeta: false
 description: "Desc Text."
-hideSummary: false
 # cover:
 #     image: "<image path/url>" # image path/url
 #     alt: "<alt text>" # alt text

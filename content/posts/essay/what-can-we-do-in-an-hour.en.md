@@ -4,14 +4,7 @@ date: '2024-04-14T12:50:23+08:00'
 series: [thinking]
 categories: [post]
 tags: [time, todo,ChatGPT]
-language: en
 description: How long is an hour?
-ShowReadingTime: true
-ShowBreadCrumbs: true
-ShowPostNavLinks: true
-ShowWordCount: true
-ShowRssButtonInSectionTermList: true
-UseHugoToc: true
 # cover:
 #     image: "<image path/url>" # image path/url
 #     alt: "<alt text>" # alt text

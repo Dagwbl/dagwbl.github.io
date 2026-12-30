@@ -5,8 +5,6 @@ draft: false
 series: ["2024"]
 categories: ["diary"]
 tags: [learn]
-language: en
-math: false
 ---
 
 ## Mar 30

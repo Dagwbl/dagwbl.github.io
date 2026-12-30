@@ -6,21 +6,8 @@ series:
 categories:
 tags:
   - todo
-language: en
-showToc: false
-TocOpen: false
 draft: false
-math: false
-hidemeta: false
 description: Desc Text.
-hideSummary: false
-searchHidden: true
-ShowReadingTime: true
-ShowBreadCrumbs: true
-ShowPostNavLinks: true
-ShowWordCount: true
-ShowRssButtonInSectionTermList: true
-UseHugoToc: true
 ---
 
 ## Background

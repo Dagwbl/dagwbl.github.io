@@ -6,9 +6,6 @@ tags:
 series: []
 categories:
   - diary
-language: zh
-tocOpen: true
-math: false
 ---
 
 ## 4月16日

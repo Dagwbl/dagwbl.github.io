@@ -8,21 +8,8 @@ categories:
 tags:
   - reading
   - writing
-language: en
-showToc: true
-TocOpen: true
 draft: false
-math: false
-hidemeta: false
 description: Some notes about English writing.
-hideSummary: false
-searchHidden: true
-ShowReadingTime: true
-ShowBreadCrumbs: true
-ShowPostNavLinks: true
-ShowWordCount: true
-ShowRssButtonInSectionTermList: true
-UseHugoToc: true
 ---
 
 
