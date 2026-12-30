@@ -12,8 +12,6 @@ tags:
   - hugo
   - git
   - todo
-math: true
-language: en
 ---
 
 

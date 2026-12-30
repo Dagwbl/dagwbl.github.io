@@ -4,13 +4,8 @@ date: '{{ .Date }}'
 categories: []
 series: []
 tags: []
-showToc: false
-TocOpen: false
 draft: false
-math: false
-hidemeta: false
 description: ""
-hideSummary: false
 # cover:
 #     image: "<image path/url>" # image path/url
 #     alt: "<alt text>" # alt text

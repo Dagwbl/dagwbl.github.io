@@ -15,7 +15,6 @@ location:
   - gym
   - office
   - home
-rating:
 stime:
 release: 0
 draft: true

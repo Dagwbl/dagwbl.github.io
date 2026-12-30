@@ -50,3 +50,18 @@ taxonomies:
   category: categories
   tag: tags
   series: series
+
+# Keep KaTeX enabled for these posts without adding an Obsidian property.
+cascade:
+  - params:
+      math: true
+    target:
+      path: /posts/note/code/debug-footprint
+  - params:
+      math: true
+    target:
+      path: /posts/note/learn/note_20250216220504
+  - params:
+      math: true
+    target:
+      path: /posts/note/learn/note_20250324161059

@@ -1,7 +1,7 @@
 ---
 title: 
 author: 
-date: "{{date:YYYY-MM-DDTHH:mm:ssZ}}"
+date: <% tp.date.now('YYYY-MM-DDTHH:mm:ssZ') %>
 description: ""
 categories: []
 series: []

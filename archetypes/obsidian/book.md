@@ -1,20 +1,12 @@
 ---
 title: <% tp.file.title %>
-date: <% tp.date.now() %>
+date: <% tp.date.now('YYYY-MM-DDTHH:mm:ssZ') %>
 author: 
 description: ""
 categories: []
 series: []
 tags: 
   - 
-publisher: 
-publishdate: 
-pages: 
-cover: 
-rating: 
-status: 
-re_read: 
-recommended_by: 
 ---
 
 ## Review

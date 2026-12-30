@@ -65,31 +65,17 @@ The `.github/workflows/DeployWebsite.yaml` workflow:
 
 ### Hugo Frontmatter (YAML)
 
-Every content file requires this frontmatter structure:
+Keep front matter focused on content metadata. Use site defaults for display and search settings rather than adding per-page overrides.
 
 ```yaml
 ---
 title: "Page Title"
 date: 2025-01-01T12:00:00+08:00
 categories: [note]
+series: []
 tags: []
-showToc: true
-TocOpen: false
 draft: false
-math: false
-hidemeta: false
-comments: true
 description: "Page description."
-disableHLJS: false
-disableShare: false
-hideSummary: false
-searchHidden: false
-ShowReadingTime: true
-ShowBreadCrumbs: true
-ShowPostNavLinks: true
-ShowWordCount: true
-UseHugoToc: true
-ShowRssButtonInSectionTermList: true
 ---
 ```
 
