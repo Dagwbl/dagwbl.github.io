@@ -15,7 +15,7 @@ aliases: [/navi/friend_links/]
 |所在地|加拿大金斯顿|
 |座右铭|君子不器|
 |邮箱|dagwbl@outlook.com|
-|博客源码|[Dagwbl/dagwbl.github.io](https://github.com/Dagwbl/dagwbl.github.io)|
+|博客源码|[Dagwbl/jinpeng.cv](https://github.com/Dagwbl/jinpeng.cv)|
 {.about-facts}
 
 {{< heatmap >}}

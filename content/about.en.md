@@ -15,7 +15,7 @@ aliases: [/navi/friend_links/]
 |Location|Kingston, Canada|
 |Motto|A gentleman is not a mere instrument.|
 |Email|dagwbl@outlook.com|
-|Blog source|[Dagwbl/dagwbl.github.io](https://github.com/Dagwbl/dagwbl.github.io)|
+|Blog source|[Dagwbl/jinpeng.cv](https://github.com/Dagwbl/jinpeng.cv)|
 {.about-facts}
 
 {{< heatmap >}}
